@@ -66,12 +66,14 @@ digital_rain/
 
 ## 🚀 ローカル開発
 
+開発に使う道具（Python・http-server・Biome）は Nix flake と direnv で用意します。[Nix](https://nixos.org/)（flakes を有効化）と [direnv](https://direnv.net/) を入れたうえで、リポジトリ直下で一度だけ `direnv allow` を実行してください（direnv を使わない場合は `nix develop`）。
+
 ```bash
 # リポジトリをクローン
 git clone [repository-url]
 cd digital_rain
 
-# ローカルサーバーで起動（例: Python）
+# ローカルサーバーで起動（例: Python。http-server でも可）
 python -m http.server 8000
 
 # ブラウザでアクセス
